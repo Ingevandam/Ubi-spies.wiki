@@ -38,26 +38,26 @@ Wendy:
 * Hoe belangrijk vindt je slapen?
 
 Mitchel:
-Wat is jouw slaapritme?
-Wat is jouw slaapritueel?
-Hoeveel uren per dag ben je wakker?
-Hoe actief ben je als je wakker bent?
-Hoeveel caffeine neem je tot je?
-In wat voor klimaat slaap je?
-Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?
-Hoe licht is je kamer waarin je slaapt?
-Slaap je consequent op een bepaalde tijd?
-Eet je voordat je gaat slapen?
-Wanneer voel jij je het best uitgerust?
-Droom jij als je slaapt? Kan je deze herinneren?
-Wat heb je aan als je gaat slapen?
-Waarvoor moet je opstaan?
-Slaap je alleen of samen?
-Hoevaak sport je?
-Hoe laat wordt je meestal wakker?
-Waardoor wordt je wakker gemaakt?
-Hoe lang duurt het gemiddeld om in slaap te vallen?
-Hoe laat ga je slapen?
+* Wat is jouw slaapritme?
+* Wat is jouw slaapritueel?
+* Hoeveel uren per dag ben je wakker?
+* Hoe actief ben je als je wakker bent?
+* Hoeveel caffeine neem je tot je?
+* In wat voor klimaat slaap je?
+* Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?
+* Hoe licht is je kamer waarin je slaapt?
+* Slaap je consequent op een bepaalde tijd?
+* Eet je voordat je gaat slapen?
+* Wanneer voel jij je het best uitgerust?
+* Droom jij als je slaapt? Kan je deze herinneren?
+* Wat heb je aan als je gaat slapen?
+* Waarvoor moet je opstaan?
+* Slaap je alleen of samen?
+* Hoevaak sport je?
+* Hoe laat wordt je meestal wakker?
+* Waardoor wordt je wakker gemaakt?
+* Hoe lang duurt het gemiddeld om in slaap te vallen?
+* Hoe laat ga je slapen?
 
 **20 vragen aan de doelgroep (inge)**<br>
 1. Hoe laat ga je naar bed?<br>
