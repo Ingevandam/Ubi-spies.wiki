@@ -16,3 +16,5 @@ Hoe kunnen we er voor zorgen dat CMD'ers die moeilijk in slaap vallen, makkelijk
 Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
 
 registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
+
+
