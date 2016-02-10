@@ -103,6 +103,8 @@ Levin
 * tel je schaapjes?
 * heb je al eens iets geprobeerd om sneller in slaap te vallen?
 * hoe lang slaap je gemiddeld?
+* hoe wordt je doordeweeks wakker?
+* hoe wordt je in het weekend wakker?
 
 Convergeren vragen aan doelgroep:
 * Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt?
@@ -120,6 +122,11 @@ Convergeren vragen aan doelgroep:
 * **Wat is jouw slaapritueel?**
 * **Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?**
 * **Wanneer voel jij je het best uitgerust?**
+* wat is je slaapritueel?
+* wat is jouw slaap houding?
+* sport je?
+* hoe wordt je doordeweeks wakker?
+* hoe ziet jou dag eruit wanneer je niet goed slaapt?
 
 
 
