@@ -111,8 +111,14 @@ Convergeren vragen aan doelgroep:
 * Wat is het verschil in hartslag tussen wakker en slapen?
 * Wat is het verschil in beweging tussen wakker en slapen?
 * Wat is het verschil in ademhaling tussen wakker en slapen?
+* Welke factoren houden je wakker?
+* Voel je je moe als je gaat slapen?
+* Waar wordt je moe van?
+* Val je snel in slaap? Hoelang doe je daar ongeveer over?
+* Voel je je moe of uitgerust overdag?
 
 
 Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
+
 
 registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
