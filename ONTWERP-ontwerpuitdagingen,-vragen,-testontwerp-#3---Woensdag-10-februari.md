@@ -82,3 +82,26 @@ Mitchel:
 18. Waar wordt je moe van?<br>
 19. Wat maakt je energiek?<br>
 20. Wie maakt je wakker?<br>
+
+Levin
+* hoe wordt je wakker?
+* hoe laat ga je slapen?
+* met wie slaap je?
+* slaap je met kussens?
+* wat is je slaapritueel?
+* wat is jouw slaap houding?
+* wat doe je voor je gaat slapen?
+* sport je?
+* douche je voor het slapen gaan?
+* wat eet je voor dat je slapen gaat?
+* wat heb je aan als je slaapt?
+* wat zorgt ervoor dat je niet goed slaapt?
+* hoe ziet jou dag eruit wanneer je niet goed slaapt?
+* hoe ziet jou volgende dat eruit wanneer je niet goed slaapt.?
+* wat drink je voor je slapen gaat?
+* heb je huisdieren?
+* onthoudt je vaak je dromen?
+* heb je vaak nachtmerries?
+* tel je schaapjes?
+* heb je al eens iets geprobeerd om sneller in slaap te vallen?
+* hoe lang slaap je gemiddeld?
