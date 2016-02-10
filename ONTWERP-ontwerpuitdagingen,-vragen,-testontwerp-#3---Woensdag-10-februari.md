@@ -116,10 +116,10 @@ Convergeren vragen aan doelgroep:
 * Waar wordt je moe van?
 * Val je snel in slaap? Hoelang doe je daar ongeveer over?
 * Voel je je moe of uitgerust overdag?
-**Wat is jouw slaapritme?**
-**Wat is jouw slaapritueel?**
-**Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?**
-**Wanneer voel jij je het best uitgerust?**
+* **Wat is jouw slaapritme?**
+* **Wat is jouw slaapritueel?**
+* **Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?**
+* **Wanneer voel jij je het best uitgerust?**
 
 
 
