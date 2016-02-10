@@ -107,39 +107,39 @@ Levin
 * hoe wordt je in het weekend wakker?
 
 Convergeren vragen aan doelgroep:
-* Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt? 
+* Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt? <br>
 tijdsindicatie concreet antwoord
-* Hoeveel uur slaap je meestal?
+* Hoeveel uur slaap je meestal?<br>
 tijdsindicatie concreet antwoord
-* Hoe slaap je (omgeving)?
+* Hoe slaap je (omgeving)?<br>
 beschrijvend, kenmerken
-* Beweeg je veel tijdens het slapen?
+* Beweeg je veel tijdens het slapen?<br>
 ja of nee
-* Welke factoren houden je wakker?
+* Welke factoren houden je wakker?<br>
 voorbeelden, opsomming
-* hoe voel je je als je gaat slapen?
+* hoe voel je je als je gaat slapen?<br>
 emotionele beschrijving
-* Waar wordt je moe van?
+* Waar wordt je moe van?<br>
 beschrijving van bezigheid en/of activiteit
-* Hoelang duurt het voordat je in slaap valt?
+* Hoelang duurt het voordat je in slaap valt?<br>
 concreet antwoord..
-* Voel je je moe of uitgerust overdag?
+* Voel je je moe of uitgerust overdag?<br>
 moe of uitgerust
-* Wat is jouw slaapritme?
-diepte waarin je slaap
+* Wat is jouw slaapritme?<br>
+diepte waarin je slaap<br>
 biologische klok
-* Wat is jouw slaapritueel?
+* Wat is jouw slaapritueel?<br>
 beschrijvend antwoord, user journey
-* Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?
+* Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?<br>
 opsomming en emoties
-* Wanneer voel jij je het best uitgerust?
+* Wanneer voel jij je het best uitgerust?<br>
 opsomming, oorzaken
-* wat is jouw slaap houding?
-* hoe veel slaap heb je nodig om je relaxed voelen?
+* wat is jouw slaap houding?<br>
+* hoe veel slaap heb je nodig om je relaxed voelen?<br>
 concreet antwoord
-* Hoeveel sport je?
+* Hoeveel sport je?<br>
 dagelijkse beweging
-* hoe wordt je doordeweeks wakker?
+* hoe wordt je doordeweeks wakker?<br>
 middel om wakker te worden
 
 
