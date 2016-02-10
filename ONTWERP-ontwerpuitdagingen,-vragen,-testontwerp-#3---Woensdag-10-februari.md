@@ -18,7 +18,9 @@ Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
 registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
 
 Wendy:
-
+* Hoe vaak wordt je wakker 's nachts?
+* Waar van wordt je wakker?
+* Wanneer vindt je het lastig om wakker te worden?
 * Weet je je dromen nog ?
 * Wanneer kun je niet slapen?
 * Hoe laat sta je op?
