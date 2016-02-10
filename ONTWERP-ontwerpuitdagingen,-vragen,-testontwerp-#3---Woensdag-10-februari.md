@@ -13,9 +13,7 @@ Planning voor dit ontwerp blok:
 Ontwerp uitdaging, met beschrijving van doelgroep en huidige en gewenste situatie:
 Hoe kunnen we er voor zorgen dat CMD'ers die moeilijk in slaap vallen, makkelijker in slaap kunnen vallen.
 
-Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
-
-registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
+Divergeren vragen aan doelgroep:
 
 Wendy:
 * Hoe vaak wordt je wakker 's nachts?
@@ -24,12 +22,12 @@ Wendy:
 * Weet je je dromen nog ?
 * Wanneer kun je niet slapen?
 * Hoe laat sta je op?
-* Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt?
-* Hoeveel uur slaap je meestal?
-* Hoe slaap je (omgeving) ?
-* Wat is het verschil in hartslag tussen wakker en slapen?
-* Wat is het verschil in beweging tussen wakker en slapen?
-* Wat is het verschil in ademhaling tussen wakker en slapen?
+*** Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt?**
+*** Hoeveel uur slaap je meestal?**
+*** Hoe slaap je (omgeving) ?**
+*** Wat is het verschil in hartslag tussen wakker en slapen?**
+*** Wat is het verschil in beweging tussen wakker en slapen?**
+*** Wat is het verschil in ademhaling tussen wakker en slapen?**
 * Wat is er fijn aan slapen?
 * Wat is er vervelend aan slapen?
 * Praat je in je slaap?
@@ -105,3 +103,10 @@ Levin
 * tel je schaapjes?
 * heb je al eens iets geprobeerd om sneller in slaap te vallen?
 * hoe lang slaap je gemiddeld?
+
+Convergeren vragen aan doelgroep:
+
+
+Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
+
+registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
