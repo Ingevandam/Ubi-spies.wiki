@@ -24,51 +24,18 @@ wat kan die niet
 * accelero meter
 * giroscoop 
 
- 
- 
-* lijst van inputs en outputs van de Q Edison
-inputs
-licht = 
+Het programmeren van de Q Edison kan via de software genaamd 'Edware'. 
 
-hij kan zich niet verticaal verplaatsen
+_**lijst van bouwstenen voor flows met parameters**_
 
-geluid genereren
-lijnen traceren 
-licht waarnemen
-zich voortbewegen
-zijn licht branden
-obstakels vermijden
-data transmitten 
+0 is slapen en 1 is wakker worden dus als je 3 keer wakker bent geworden in de nacht heb je 
+meet onder de 30   
 
-outputs:
+_**lijst van voorbeeld cases in volgorde van informativiteit**_
 
 
-* lijst van bouwstenen voor flows met parameters
-* lijst van voorbeeld cases in volgorde van informativiteit
+actuatoren: wat doet je doelgroep
 
 
-
-Wat kan hij zoal? + Inputs: 
-2 infraroodlampen
-obstakels detecteren infrarood ontvang module lijkheid tot het aanleren van commando's van afstandbedieningen. Rode Led onderop --> lijnen volgen, bardcodes lezen 2 lichtsensoren, voor links en rechts 1 geluidssensor
-
-
-Outputs:
-
-Rijden 
-2 rode lampjes 
-2 infraroodlampjes 
-geluid
-
-Je kan programmeren via software die te downloaden is op de website
-
-welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5) ...
-
-Hij kan niet vliegen, hij geen vleugels/propeller etc heeft.
-Hij kan niet zwemmen, niet waterproof.
-Hij herkent geen kleuren, geen kleuren sensor.
-Hij rijdt niet over dunne lijnen, herkent hij niet.
-Hij kan geen polyfoon geluid produceren, geen juiste speakers.
-Hij kan niet voelen/emoties, want robot
-Hij kan niet zijn wielen kantelen, wielen zitten vast.
-Hij kan geen zijwaartse bewegingen maken, wielen zitten vast.
+wat zijn de beperkingen van de Q Edison?
+welke gedragingen kun je niet uitlokken met een Q Edison? Waarom niet? (elke student ten minste 5)
