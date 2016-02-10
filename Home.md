@@ -1,4 +1,4 @@
-Welcome op de Ubi-spies wiki!
+Welkom op de Ubi-spies wiki!
 
 Dinsdag 09 februari <br>
 1. Test 1 <br>
@@ -8,5 +8,7 @@ Dinsdag 09 februari <br>
 Woensdag 10 februari <br>
 1. Ontwerp voldoende <br>
 2. Ontwerp goed <br>
+3. Prototypen voldoende <br>
+4. Prototypen goed <br>
 
 
