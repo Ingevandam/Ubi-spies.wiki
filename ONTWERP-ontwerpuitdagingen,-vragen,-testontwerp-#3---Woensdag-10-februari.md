@@ -1,7 +1,6 @@
 
 
 
-
 Planning voor dit ontwerp blok:
 - 20 minuten divergeren
 - 10 minuten convergeren
