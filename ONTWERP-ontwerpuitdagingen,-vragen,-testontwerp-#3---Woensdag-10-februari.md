@@ -2,14 +2,18 @@
 
 
 
-planning voor dit ontwerp blok
-plan deze ontwerpfase (één of twee keer 90 minuten); timebox de taken. Zijn er nog meer taken?
+Planning voor dit ontwerp blok:
+- 20 minuten divergeren
+- 10 minuten convergeren
+- 10 minuten bespreken 
+- 10 minuten vragen divergeren
+- 10 minuten vragen convergeren
+- 10 minuten bespreken
+- 20 minuten registeren 
 
-ontwerpuitdaging, met beschrijving van doelgroep en huidige en gewenste situatie.
+Ontwerp uitdaging, met beschrijving van doelgroep en huidige en gewenste situatie:
+Hoe kunnen we er voor zorgen dat CMD'ers die moeilijk in slaap vallen, makkelijker in slaap kunnen vallen.
 
-divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens.
-convergeer. Kies uit alle ingebrachte ontwerpuitdagingen één uitdaging om aan te pakken.
+Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
 
-geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
-vraag. bedenk vragen om aan je doelgroep te stellen. Divergeer en convergeer hierin. Elke teamlid brengt er ten minste 20 in.
 registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
