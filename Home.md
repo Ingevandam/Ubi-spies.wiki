@@ -7,7 +7,7 @@ Dinsdag 09 februari <br>
 
 Woensdag 10 februari <br>
 1. [Ontwerp voldoende](https://github.com/Ingevandam/Ubi-spies/wiki/ONTWERP-ontwerpuitdagingen,-vragen,-testontwerp-%233---Woensdag-10-februari)<br>
-2. Ontwerp goed <br>
+2. [Ontwerp goed](https://github.com/Ingevandam/Ubi-spies/wiki/ONTWERP---algorithme-voor-testcase-%234---woensdag-10-februari) <br>
 3. Prototypen voldoende <br>
 4. Prototypen goed <br>
 
