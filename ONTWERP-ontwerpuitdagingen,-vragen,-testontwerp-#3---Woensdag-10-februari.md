@@ -121,8 +121,6 @@ voorbeelden, opsomming
 emotionele beschrijving
 * Waar wordt je moe van?<br>
 beschrijving van bezigheid en/of activiteit
-* Hoelang duurt het voordat je in slaap valt?<br>
-concreet antwoord..
 * Voel je je moe of uitgerust overdag?<br>
 moe of uitgerust
 * Wat is jouw slaapritme?<br>
@@ -144,6 +142,47 @@ middel om wakker te worden
 
 
 Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
+
+Direct doen:
+* Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt? <br>
+tijdsindicatie concreet antwoord
+* Welke factoren houden je wakker?<br>
+voorbeelden, opsomming
+* Wanneer voel jij je het best uitgerust?<br>
+opsomming, oorzaken
+* hoe veel slaap heb je nodig om je relaxed voelen?<br>
+concreet antwoord
+
+Snel doen:
+* Hoeveel uur slaap je meestal?<br>
+tijdsindicatie concreet antwoord
+* Hoe slaap je (omgeving)?<br>
+beschrijvend, kenmerken
+* Wat is jouw slaapritueel?<br>
+beschrijvend antwoord, user journey
+* Wat is jouw slaapritme?<br>
+diepte waarin je slaap<br>
+biologische klok
+* hoe wordt je doordeweeks wakker?<br>
+middel om wakker te worden
+
+Later doen:
+
+* Beweeg je veel tijdens het slapen?<br>
+ja of nee
+* hoe voel je je als je gaat slapen?<br>
+emotionele beschrijving
+* Waar wordt je moe van?<br>
+beschrijving van bezigheid en/of activiteit
+* wat is jouw slaap houding?<br>
+
+Nooit
+* Voel je je moe of uitgerust overdag?<br>
+moe of uitgerust
+* Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?<br>
+opsomming en emoties
+* Hoeveel sport je?<br>
+dagelijkse beweging
 
 
 registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
