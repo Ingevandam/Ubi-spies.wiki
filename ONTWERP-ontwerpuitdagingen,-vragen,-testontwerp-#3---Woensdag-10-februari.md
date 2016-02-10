@@ -22,12 +22,12 @@ Wendy:
 * Weet je je dromen nog ?
 * Wanneer kun je niet slapen?
 * Hoe laat sta je op?
-***Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt?**
-***Hoeveel uur slaap je meestal?**
-*** Hoe slaap je (omgeving) ?**
-*** Wat is het verschil in hartslag tussen wakker en slapen?**
-*** Wat is het verschil in beweging tussen wakker en slapen?**
-*** Wat is het verschil in ademhaling tussen wakker en slapen?**
+* ** Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt?**
+* ** Hoeveel uur slaap je meestal?**
+* ** Hoe slaap je (omgeving) ?**
+* ** Wat is het verschil in hartslag tussen wakker en slapen?**
+* ** Wat is het verschil in beweging tussen wakker en slapen?**
+* ** Wat is het verschil in ademhaling tussen wakker en slapen?**
 * Wat is er fijn aan slapen?
 * Wat is er vervelend aan slapen?
 * Praat je in je slaap?
