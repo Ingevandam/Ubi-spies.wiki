@@ -39,7 +39,7 @@ Waardoor wordt je wakker gemaakt?
 Hoe lang duurt het gemiddeld om in slaap te vallen?
 Hoe laat ga je slapen?
 
-**20 vragen aan de doelgroep**<br>
+**20 vragen aan de doelgroep (inge)**<br>
 1. Hoe laat ga je naar bed?<br>
 2. Hoe laat slaap je dan?<br>
 3. Slaap je alleen?<br>
