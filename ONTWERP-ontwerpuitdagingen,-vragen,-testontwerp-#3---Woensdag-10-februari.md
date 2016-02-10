@@ -143,57 +143,62 @@ middel om wakker te worden
 
 Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
 
-Direct doen:
+**Direct doen:**
 * Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt? <br>
 tijdsindicatie concreet antwoord<br>
-- 20 minuten
+20 minuten
 * Welke factoren houden je wakker?<br>
 voorbeelden, opsomming <br>
-- licht, geluid, warmte, stank, gedachten.
+licht, geluid, warmte, stank, gedachten.
 * Wanneer voel jij je het best uitgerust?<br>
 opsomming, oorzaken<br>
-- na een vrije dag, op vakantie.
+na een vrije dag, op vakantie.
 * Hoe veel slaap heb je nodig om je relaxed voelen?<br>
 concreet antwoord <br>
-- 8 uur
+8 uur
 
-Snel doen:
+**Snel doen:**
 * Hoeveel uur slaap je meestal?<br>
 tijdsindicatie concreet antwoord <br>
-- 7 uur
+7 uur
 * Hoe slaap je (omgeving)?<br>
 beschrijvend, kenmerken <br>
-- in een twee persoons bed, een kleine volle rommelige kamer.
+In een twee persoons bed, een kleine volle rommelige kamer.
 * Wat is jouw slaapritueel?<br>
 beschrijvend antwoord, user journey <br>
-- Ik ga eerst douche, dan tanden poetsen, pyjama aan doen en dan nog 1 aflevering kijken op Netflix.
+Ik ga eerst douchen, dan tanden poetsen, pyjama aan doen en dan nog 1 aflevering kijken op Netflix.
 * Wat is jouw slaapritme?<br>
 diepte waarin je slaapt<br>
 biologische klok<br>
-- vijf keer per week vroeg eruit en 's avonds proberen te slapen om 12 uur.
+Vijf keer per week vroeg eruit en 's avonds proberen te slapen om 12 uur.
 * Hoe wordt je doordeweeks wakker?<br>
 middel om wakker te worden <br>
-- Een wekker op mijn iphone
+Een wekker op mijn iphone
 
-Later doen:
-
+**Later doen:**
 * Beweeg je veel tijdens het slapen?<br>
 ja of nee <br>
-- ja <br>
+ja 
 * Hoe voel je je als je gaat slapen?<br>
-emotionele beschrijving
-
+emotionele beschrijving <br>
+Gestrest en depressief
 * Waar wordt je moe van?<br>
-beschrijving van bezigheid en/of activiteit
+beschrijving van bezigheid en/of activiteit <br>
+Sex
 * wat is jouw slaap houding?<br>
+Beschrijving <br>
+Ik slaap op mijn buik
 
-Nooit
+**Nooit**
 * Voel je je moe of uitgerust overdag?<br>
-moe of uitgerust
+moe of uitgerust <br>
+Heel moe
 * Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?<br>
-opsomming en emoties
+opsomming en emoties <br>
+Aan school en dan voel ik me gestresst
 * Hoeveel sport je?<br>
-dagelijkse beweging
+dagelijkse beweging <br>
+Een halfje uurtje hardlopen per dag.
 
 
 registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
