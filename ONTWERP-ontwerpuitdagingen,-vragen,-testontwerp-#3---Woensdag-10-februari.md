@@ -107,28 +107,40 @@ Levin
 * hoe wordt je in het weekend wakker?
 
 Convergeren vragen aan doelgroep:
-* Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt?
+* Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt? 
+tijdsindicatie concreet antwoord
 * Hoeveel uur slaap je meestal?
-* Hoe slaap je (omgeving) ?
-* Wat is het verschil in hartslag tussen wakker en slapen?
-* Wat is het verschil in beweging tussen wakker en slapen?
-* Wat is het verschil in ademhaling tussen wakker en slapen?
+tijdsindicatie concreet antwoord
+* Hoe slaap je (omgeving)?
+beschrijvend, kenmerken
+* Beweeg je veel tijdens het slapen?
+ja of nee
 * Welke factoren houden je wakker?
-* Voel je je moe als je gaat slapen?
+voorbeelden, opsomming
+* hoe voel je je als je gaat slapen?
+emotionele beschrijving
 * Waar wordt je moe van?
-* Val je snel in slaap? Hoelang doe je daar ongeveer over?
+beschrijving van bezigheid en/of activiteit
+* Hoelang duurt het voordat je in slaap valt?
+concreet antwoord..
 * Voel je je moe of uitgerust overdag?
-* **Wat is jouw slaapritme?**
-* **Wat is jouw slaapritueel?**
-* **Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?**
-* **Wanneer voel jij je het best uitgerust?**
-* wat is je slaapritueel?
+moe of uitgerust
+* Wat is jouw slaapritme?
+diepte waarin je slaap
+biologische klok
+* Wat is jouw slaapritueel?
+beschrijvend antwoord, user journey
+* Waar denk je aan als je in bed ligt? Hoe voel jij je bij deze gedachten?
+opsomming en emoties
+* Wanneer voel jij je het best uitgerust?
+opsomming, oorzaken
 * wat is jouw slaap houding?
-* sport je?
+* hoe veel slaap heb je nodig om je relaxed voelen?
+concreet antwoord
+* Hoeveel sport je?
+dagelijkse beweging
 * hoe wordt je doordeweeks wakker?
-* hoe ziet jou dag eruit wanneer je niet goed slaapt?
-
-
+middel om wakker te worden
 
 
 Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
