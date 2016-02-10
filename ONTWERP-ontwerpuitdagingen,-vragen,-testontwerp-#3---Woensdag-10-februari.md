@@ -145,33 +145,44 @@ Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
 
 Direct doen:
 * Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt? <br>
-tijdsindicatie concreet antwoord
+tijdsindicatie concreet antwoord<br>
+- 20 minuten
 * Welke factoren houden je wakker?<br>
-voorbeelden, opsomming
+voorbeelden, opsomming <br>
+- licht, geluid, warmte, stank, gedachten.
 * Wanneer voel jij je het best uitgerust?<br>
-opsomming, oorzaken
-* hoe veel slaap heb je nodig om je relaxed voelen?<br>
-concreet antwoord
+opsomming, oorzaken<br>
+- na een vrije dag, op vakantie.
+* Hoe veel slaap heb je nodig om je relaxed voelen?<br>
+concreet antwoord <br>
+- 8 uur
 
 Snel doen:
 * Hoeveel uur slaap je meestal?<br>
-tijdsindicatie concreet antwoord
+tijdsindicatie concreet antwoord <br>
+- 7 uur
 * Hoe slaap je (omgeving)?<br>
-beschrijvend, kenmerken
+beschrijvend, kenmerken <br>
+- in een twee persoons bed, een kleine volle rommelige kamer.
 * Wat is jouw slaapritueel?<br>
-beschrijvend antwoord, user journey
+beschrijvend antwoord, user journey <br>
+- Ik ga eerst douche, dan tanden poetsen, pyjama aan doen en dan nog 1 aflevering kijken op Netflix.
 * Wat is jouw slaapritme?<br>
-diepte waarin je slaap<br>
-biologische klok
-* hoe wordt je doordeweeks wakker?<br>
-middel om wakker te worden
+diepte waarin je slaapt<br>
+biologische klok<br>
+- vijf keer per week vroeg eruit en 's avonds proberen te slapen om 12 uur.
+* Hoe wordt je doordeweeks wakker?<br>
+middel om wakker te worden <br>
+- Een wekker op mijn iphone
 
 Later doen:
 
 * Beweeg je veel tijdens het slapen?<br>
-ja of nee
-* hoe voel je je als je gaat slapen?<br>
+ja of nee <br>
+- ja <br>
+* Hoe voel je je als je gaat slapen?<br>
 emotionele beschrijving
+
 * Waar wordt je moe van?<br>
 beschrijving van bezigheid en/of activiteit
 * wat is jouw slaap houding?<br>
