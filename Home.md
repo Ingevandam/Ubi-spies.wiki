@@ -6,7 +6,7 @@ Dinsdag 09 februari <br>
 3. [Analyse goed](https://github.com/Ingevandam/Ubi-spies/wiki/Video-van-paradox:-toepasbaarheid-menselijke-maat-op-drones-%238)<br>
 
 Woensdag 10 februari <br>
-1. Ontwerp voldoende <br>
+1. [Ontwerp voldoende](https://github.com/Ingevandam/Ubi-spies/wiki/ONTWERP-ontwerpuitdagingen,-vragen,-testontwerp-%233---Woensdag-10-februari)<br>
 2. Ontwerp goed <br>
 3. Prototypen voldoende <br>
 4. Prototypen goed <br>
