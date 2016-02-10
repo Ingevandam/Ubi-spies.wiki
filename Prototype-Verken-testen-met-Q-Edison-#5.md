@@ -1,28 +1,28 @@
-INPUT > PROCESS > OUTPUT
-infrarood waarnemen > rijden
-infrarood waarnemen > geluid produceren
-infrarood waarnemen >  
-licht waarnemen > rijden
-licht waarnemen > geluid produceren
-geluid waarnemen > rijden
-geluid waarnemen > geluid produceren
-contrast detecteren (lijn) > rijden
-contrast detecteren (lijn) > geluid produceren
-scannen > actie uitvoeren
+INPUT > PROCESS > OUTPUT <br>
+* infrarood waarnemen > rijden
+* infrarood waarnemen > geluid produceren
+* infrarood waarnemen >  
+* licht waarnemen > rijden
+* licht waarnemen > geluid produceren
+* geluid waarnemen > rijden
+* geluid waarnemen > geluid produceren
+* contrast detecteren (lijn) > rijden
+* contrast detecteren (lijn) > geluid produceren
+* scannen > actie uitvoeren
 
 wat kan die niet
-kleur verschillen zien
-temperatuur meten
-geen gps
-geen beeld opnemen
-geen beeld overdragen
-hij kan geen fysieke elementen produceren
-kent geen gevaar
-geluiden opnemen
-niet verbonden met het internet
-fm
-accelero meter
-giroscoop 
+* kleur verschillen zien
+* temperatuur meten
+* geen gps
+* geen beeld opnemen
+* geen beeld overdragen
+* hij kan geen fysieke elementen produceren
+* kent geen gevaar
+* geluiden opnemen
+* niet verbonden met het internet
+* fm
+* accelero meter
+* giroscoop 
 
  
  
