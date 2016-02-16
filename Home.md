@@ -15,18 +15,18 @@ Woensdag 10 februari <br>
 # Welkom op de Ubi-spies wiki.
 ## Week 1
 ### Dinsdag 09 februari
-Testen
-Analyse
+Testen <br>
+Analyse <br>
 
 ### Woensdag 10 februari
-Ontwerpen
-Prototypen
+Ontwerpen <br>
+Prototypen <br>
 
 ## Week 2
 ### Dinsdag 16 februari
-Ontwerpen
-Prototypen
+Ontwerpen <br>
+Prototypen <br>
 
 ### Woensdag 17 februari
-Testen
-Analyse 
+Testen <br>
+Analyse  <br>
