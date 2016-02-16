@@ -1,5 +1,5 @@
+## Probleem opdelen
 **voldoende**<br>
-**Probleem opdelen**<br>
 * Beschrijf als team de begin- en doelsituatie van het gekozen probleem.
 *  Per student: beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.
 *  Per student: identificeer en beschrijf een aanname die je doet
@@ -11,8 +11,8 @@ heldere begin- en doelsitatie van het probleem op de teampagina
 per student: een diagram om van A naar B te komen
 per student: een omschrijving van een test die bewijst dat je het fout hebt
 
-_*goed*_<br>
-**testontwerp**<br>
+## testontwerp
+*goed*<br>
 werk je individuele testontwerp uit #18 op, met de tot nu toe opgedane kennis. o.a.
 * beschrijf de variabelen
 * beschrijf manieren waarop het fout kan gaan
