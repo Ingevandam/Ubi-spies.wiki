@@ -10,7 +10,7 @@
 
 ## Week 2
 ### Dinsdag 16 februari
-Ontwerpen <br>
+[Ontwerpen](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-dinsdag-16-februari#ontwerpen-dinsdag-16-februari) <br>
 [Prototypen](https://github.com/Ingevandam/Ubi-spies/wiki/Prototypen-dinsdag-16-februari#prototypen-dinsdag-16-februari) <br>
 
 ### Woensdag 17 februari
