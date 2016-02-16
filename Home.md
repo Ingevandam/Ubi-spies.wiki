@@ -11,7 +11,7 @@ Woensdag 10 februari <br>
 [Analyse](https://github.com/Ingevandam/Ubi-spies/wiki/Analyse-dinsdag-09-februari#analyse-dinsdag-09-februari) <br>
 
 ### Woensdag 10 februari
-Ontwerpen <br>
+[Ontwerpen](https://github.com/Ingevandam/Ubi-spies/wiki/Ontwerpen-woensdag-10-februari#ontwerpen-woensdag-10-februari) <br>
 Prototypen <br>
 
 ## Week 2
