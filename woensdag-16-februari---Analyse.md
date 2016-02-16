@@ -1,4 +1,5 @@
-PERCEPTIE versus COGNITIE #14
+_**Voldoende**_
+**PERCEPTIE versus COGNITIE**
 
 * Maak inzichtelijk met behulp van schetsen het verschil tussen gewaarwording / perceptie & cognitie. Doe dit aan de hand van concrete voorbeelden.
 * Bespreek met je team wat moet worden verstaan onder een Cognitief-model en een Mentaal-Model. Schrijf dit op een A3.
@@ -6,7 +7,7 @@ PERCEPTIE versus COGNITIE #14
 * Bespreek dit aan de hand van het AFORDANCE concept. Maak dit inzichtelijk m.b.v. Schetsen.
 * Bespreek met je team wat het essentiële verschillen zijn tussen de begrippen Humanfactors / Human-centered-design / Neuro-Ethologie. Schrijf dit op een A3.
 
-Definition of done
+**Definition of done**
 
 * Maak foto’s beschikbaar op de TEAM wiki als bewijslast voor de uitvoering van de opdrachten.
 
