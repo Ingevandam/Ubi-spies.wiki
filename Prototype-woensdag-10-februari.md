@@ -11,7 +11,7 @@
 
 
 ### welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison? (Elke student ten minste 5)
-* welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
+welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?
 
 * infrarood waarnemen > rijden
 * infrarood waarnemen > geluid produceren
@@ -22,14 +22,7 @@
 * contrast detecteren (lijn) > rijden
 * contrast detecteren (lijn) > geluid produceren
 * scannen > actie uitvoeren
-
-_**lijst van bouwstenen voor flows met parameters**_
-
-0 is slapen en 1 is wakker worden dus als je 3 keer wakker bent geworden in de nacht heb je 
-meet onder de 30   
-
-_**lijst van voorbeeld cases in volgorde van informativiteit**_
-<br>
+<br><br>
 **Definition of done**
 * lijst van inputs en outputs van de Q Edison
 * lijst van bouwstenen voor flows met parameters
