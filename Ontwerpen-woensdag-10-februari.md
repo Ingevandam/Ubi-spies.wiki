@@ -201,7 +201,7 @@ Een halfje uurtje hardlopen per dag.
 
 ## algorithme voor testcase (goed) 
 ### Ontwerp flows voor je testcase; een stappenplan met beslissingsmomenten waardoor je waarnemingen kunt doen, waarmee je je concept kunt verfijnen.
-<br>
+
 Onderzoeken hoeveel uur slaap er zit tussen naar bed en slapen
 - sleep cycle: app downloaden, account aanmaken, aanzetten vanaf het moment dat je naar bed gaat, telefoon op je matras aan de oplader leggen, volgende dag uitzetten.
 - partner: partner tijd laten bijhouden hoelang het duurt voordat je slaapt.
