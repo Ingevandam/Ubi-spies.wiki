@@ -1,6 +1,6 @@
-
-
-
+# Ontwerpen woensdag 10 februari
+## Ontwerpuitdagingen, vragen, testontwerp #3 Woensdag 10 februari
+### plan deze ontwerpfase (één of twee keer 90 minuten); timebox de taken. Zijn er nog meer taken?
 Planning voor dit ontwerp blok:
 - 20 minuten divergeren
 - 10 minuten convergeren
@@ -10,10 +10,9 @@ Planning voor dit ontwerp blok:
 - 10 minuten bespreken
 - 20 minuten registeren 
 
-Ontwerp uitdaging, met beschrijving van doelgroep en huidige en gewenste situatie:
-Hoe kunnen we er voor zorgen dat CMD'ers die moeilijk in slaap vallen, makkelijker in slaap kunnen vallen.
+> Hoe kunnen we er voor zorgen dat CMD'ers die moeilijk in slaap vallen, makkelijker in slaap kunnen vallen.
 
-Divergeren vragen aan doelgroep:
+###divergeer op ontwerpuitdagingen. Elk teamlid stelt ten minste 20 mogelijke en onmogelijke problematische overgangen in het leven van een student voor. Je hebt hier veel vrijheid in; het mag voor een student van 1800 zijn, of een van 2050. Liefst wel een mens.
 
 Wendy:
 * Hoe vaak wordt je wakker 's nachts?
@@ -106,7 +105,7 @@ Levin
 * hoe wordt je doordeweeks wakker?
 * hoe wordt je in het weekend wakker?
 
-Convergeren vragen aan doelgroep:
+### convergeer. Kies uit alle ingebrachte ontwerpuitdagingen één uitdaging om aan te pakken.
 * Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt? <br>
 tijdsindicatie concreet antwoord
 * Hoeveel uur slaap je meestal?<br>
@@ -140,8 +139,8 @@ dagelijkse beweging
 * hoe wordt je doordeweeks wakker?<br>
 middel om wakker te worden
 
-
-Geprioriteerde lijst van vragen aan de doelgroep, met antwoordsoorten per vraag.
+### vraag. bedenk vragen om aan je doelgroep te stellen. Divergeer en convergeer hierin. Elke teamlid brengt er ten minste 20 in.
+### registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
 
 **Direct doen:**
 * Hoelang duurt het vanaf dat je in bed ligt tot dat je slaapt? <br>
@@ -200,5 +199,3 @@ Aan school en dan voel ik me gestresst
 dagelijkse beweging <br>
 Een halfje uurtje hardlopen per dag.
 
-
-registreer. Stel een lijst op van de vragen, geprioriteerd en gesoorteerd op MoSCoW. Voeg mogelijke, verwachte, ongewenste (meer?) antwoorden toe per rij.
