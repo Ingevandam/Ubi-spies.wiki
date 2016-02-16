@@ -11,4 +11,6 @@ Woensdag 10 februari <br>
 3. [Prototypen voldoende](https://github.com/Ingevandam/Ubi-spies/wiki/Prototype-Verken-testen-met-Q-Edison-%235) <br>
 4. Prototypen goed <br>
 
+Dinsdag 16 februari<br>
+1. Analyse
 
