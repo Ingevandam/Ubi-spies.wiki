@@ -7,7 +7,7 @@ Woensdag 10 februari <br>
 # Welkom op de Ubi-spies wiki.
 ## Week 1
 ### Dinsdag 09 februari
-Testen <br>
+[Testen](https://github.com/Ingevandam/Ubi-spies/wiki/Testen-Dinsdag-09-februari#testen-dinsdag-09-februari) <br>
 [Analyse](https://github.com/Ingevandam/Ubi-spies/wiki/Analyse-dinsdag-09-februari#analyse-dinsdag-09-februari) <br>
 
 ### Woensdag 10 februari
