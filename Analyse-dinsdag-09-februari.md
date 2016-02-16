@@ -1,4 +1,6 @@
-Toepasselijkheid van menselijke maat op drones #7 
+# Analyse dinsdag 09 februari 
+## Toepasselijkheid van menselijke maat op drones
+**voldoende**
 
 Aspecten waarin menselijke maat NIET van toepassing is op drones:
 - selectie vermogen
