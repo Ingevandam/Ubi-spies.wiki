@@ -16,7 +16,7 @@ Woensdag 10 februari <br>
 ## Week 1
 ### Dinsdag 09 februari
 Testen <br>
-Analyse <br>
+[Analyse](https://github.com/Ingevandam/Ubi-spies/wiki/Analyse-dinsdag-09-februari#analyse-dinsdag-09-februari) <br>
 
 ### Woensdag 10 februari
 Ontwerpen <br>
