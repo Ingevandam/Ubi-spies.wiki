@@ -11,8 +11,8 @@ heldere begin- en doelsitatie van het probleem op de teampagina
 per student: een diagram om van A naar B te komen
 per student: een omschrijving van een test die bewijst dat je het fout hebt
 
-_*goed*_
-**testontwerp**
+_*goed*_<br>
+**testontwerp**<br>
 werk je individuele testontwerp uit #18 op, met de tot nu toe opgedane kennis. o.a.
 * beschrijf de variabelen
 * beschrijf manieren waarop het fout kan gaan
