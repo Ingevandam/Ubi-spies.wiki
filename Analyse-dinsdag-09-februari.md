@@ -26,14 +26,3 @@
 * registreer de individuele aspecten op je eigen, indivuele wiki
 * reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
 
-
-
-
-
-
-Aspecten waarin menselijke maat WEL van toepassing is op drones:
-- geluid waarnemen
-- beeld waarnemen
-- bewegeningen waarnemen
-- druk waarnemen
-- licht waarnemen
