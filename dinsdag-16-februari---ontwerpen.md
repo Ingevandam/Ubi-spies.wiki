@@ -1,3 +1,4 @@
+# Ontwerpen dinsdag 16 februari  
 ## Probleem opdelen
 **voldoende**<br>
 * Beschrijf als team de begin- en doelsituatie van het gekozen probleem.
@@ -11,7 +12,7 @@ heldere begin- en doelsitatie van het probleem op de teampagina
 per student: een diagram om van A naar B te komen
 per student: een omschrijving van een test die bewijst dat je het fout hebt
 
-## testontwerp
+## Testontwerp
 **goed**<br><br>
 werk je individuele testontwerp uit #18 op, met de tot nu toe opgedane kennis. o.a.
 * beschrijf de variabelen
