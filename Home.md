@@ -1,4 +1,7 @@
 # Welkom op de Ubi-spies wiki.
+
+Ons team bestaat uit Wendy Bakker, Inge van Dam, Mitchel Ramdjiawan en Levin das Dores.
+
 ## Week 1
 ### Dinsdag 09 februari
 [Testen](https://github.com/Ingevandam/Ubi-spies/wiki/Testen-Dinsdag-09-februari#testen-dinsdag-09-februari) <br>
