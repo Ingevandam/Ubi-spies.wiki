@@ -11,8 +11,8 @@
 *  Workshop 3D printen
 *  Workshop Lasersnijden
 *  Workshop Industrial Robotics with Rhino3D
-<br>
-**Definition of Done**
+<br><br>
+**Definition of Done**<br>
 * Maak een top-view layout van je experimenteer (test) ruimte en de functionaliteit beschrijving ervan vindbaar op de team Wiki.
 * Maak de serie schetsen die benoemen / inzichtelijk maken wat de basis elementen zijn van een gedragsexperiment beschikbaar op de team Wiki.
 * Schijf je zelf in voor een RDM MakerSpace Workshop, gebruik daarvoor de in de testruimte aanwezige inschrijflijst; reflecteer in je persoonlijk lab-journaal op het waarom van deze keuze en welke verwachting je daarbij hebt.
