@@ -3,7 +3,7 @@
 
 ### kijk deze twee filmpjes;
 * [The scientific method](https://www.youtube.com/watch?v=tUP8rFWzVt4)
-* [Test your yypothesis ](https://www.youtube.com/watch?v=46R7Tnz0Fno)
+* [Test your yypothesis ](https://www.youtube.com/watch?v=46R7Tnz0Fno) <br><br>
 bespreek in je team wat de basis elementen zijn van een gecontroleerd experiment maak dit aanschouwelijk met behulp van de Q Edison leg dit op video vast
 <br>
 **Definition of done**
