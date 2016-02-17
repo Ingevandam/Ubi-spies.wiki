@@ -1,4 +1,4 @@
-# Testen Dinsdag 09 februari
+# Testen dinsdag 09 februari
 ## (her)vertel in eigen woorden het verhaal van gecontroleerd experimenteren (voldoende)
 
 ### kijk deze twee filmpjes;
