@@ -2,9 +2,9 @@
 ## YOUR OWN EXPERIMENTAL/TEST-SPACE & CHOOSE MAKING Workshop (voldoende)
 * Creëer je eigen experimenteer (test) ruimte als team
 * Laat je inspireren door Experiments to create your own Innovation War Room
-* Bestudeer deze video: Issues in Psychological Assessment: Reliability, Validity, and Bias
+* Bestudeer deze video: Issues in Psychological Assessment: Reliability, Validity, and Bias<br>
 ### Maak een top-view layout van je experimenteer (test) ruimte en beschrijf hoe je er gebruik van gaat maken (denk als functionaliteit zoals een Kaban Canvas)
-### Bespreek in je team wat de basis elementen zijn van een gedragsexperiment; maak dit aanschouwelijk met behulp van een serie schetsen.
+### Bespreek in je team wat de basis elementen zijn van een gedragsexperiment; maak dit aanschouwelijk met behulp van een serie schetsen.<br>
 ### Bespreek met je team aan welke van de volgende workshops van de RDM Makerspace je wilt gaan deel nemen:
 * Workshop 3D printen
 *  Hands-On LoRa Workshop
