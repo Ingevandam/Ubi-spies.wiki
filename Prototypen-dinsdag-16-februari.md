@@ -86,8 +86,7 @@ Inge:
 
 * Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt.
 
-Wendy: 
-
+Wendy:
 De Edison maakt gebruik van zijn eigen programmering door middel van een programma, de Arduino programmeer je door middel van INO code, hierdoor is de manier van programmeren voor beide apparaten verschillend.
 Wat overeenkomst is dat beide apparaten via de computer zijn te programmeren.
 
