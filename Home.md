@@ -1,6 +1,6 @@
 # Welkom op de Ubi-spies wiki.
 
-Ons team bestaat uit Wendy Bakker, Inge van Dam, Mitchel Ramdjiawan en [Levin das Dores](https://github.com/0877782/Blog-Levin-das-Dores/wiki/Levin's-Ubipsych-blog).
+Ons team bestaat uit [Wendy Bakker](https://github.com/WendyBakker/ubipsych/wiki), Inge van Dam, Mitchel Ramdjiawan en [Levin das Dores](https://github.com/0877782/Blog-Levin-das-Dores/wiki/Levin's-Ubipsych-blog).
 
 ## Week 1
 ### Dinsdag 09 februari
