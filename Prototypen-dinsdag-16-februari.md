@@ -4,6 +4,7 @@
 * laat bij beiden de LED snel knipperen
 
 Code Arduino:
+
 void setup() {
   pinMode(13, OUTPUT);
 }
@@ -18,6 +19,7 @@ void loop() {
 * laat bij beiden de LED een morse-code bericht uitzenden
 
 Code Arduino:
+
 
 int ledPin =  12;    // LED verbind met pin 12
 
