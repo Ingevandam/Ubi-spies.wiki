@@ -2,7 +2,8 @@
 ## Arduino vs. Q Edison (voldoende)
 ### Laat de LED knipperen op de Q Edison én op de ingebouwde LED op een Arduino.
 * laat bij beiden de LED snel knipperen
-code Arduino:
+
+Code Arduino:
 void setup() {
   pinMode(13, OUTPUT);
 }
@@ -15,7 +16,8 @@ void loop() {
 }
 
 * laat bij beiden de LED een morse-code bericht uitzenden
-code Arduino:
+
+Code Arduino:
 
 int ledPin =  12;    // LED verbind met pin 12
 
