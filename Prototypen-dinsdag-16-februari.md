@@ -115,7 +115,7 @@ We zouden kiezen voor de Arduino wanneer we meer complexe dingen willen testen e
 * kies per persoon vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept.
 
 Wendy: 
-* Temperature Sensor - TMP36 
+Temperature Sensor - TMP36 
 SEN-10988 ROHS
 Prijs: $1.50
 Temperatuur sensor
