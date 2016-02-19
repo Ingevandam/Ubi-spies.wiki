@@ -120,6 +120,11 @@ We zouden kiezen voor de Arduino wanneer we meer complexe dingen willen testen e
 * kies per persoon vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept.
 
 [Wendy](https://github.com/WendyBakker/ubipsych/wiki/Week-2----Prototypen-Arduino:-can-you-feel-me%3F-%2313)
+* Temperatuur meter, dit kan gebruikt worden om de temperatuur in de ruimte waar iemand slaapt te meten.
+* Vinger afdruk scanner, dit kan gebruikt worden om de toegang tot bepaalde personen te beperken.
+* Geluid detector, dit kan gebruikt worden om te ontdekken wanneer iemand slaapt, als er geen geluid is.
+* Bewegingssensor, dit kan gebruikt worden om te ontdekken wanneer of hoe diep iemand slaapt, aan de hand van beweging.
+* Lichtsensor, dit kan gebruikt worden om in te spelen op het verschil tussen dag en nacht.
 
 Mitchel
 
