@@ -8,7 +8,7 @@ Doel situatie:
 8 uur en 20 minuten voor dat je moet op staan, ga je naar bed en val je binnen 20 minuten in slaap.
 
 ### Per student: beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.
-Wendy
+[Wendy](https://github.com/WendyBakker/ubipsych/wiki/Week-2---ONTWERPEN-Probleem-opdelen-%2318----dinsdag-16-februari)
 
 Mitchel
 
