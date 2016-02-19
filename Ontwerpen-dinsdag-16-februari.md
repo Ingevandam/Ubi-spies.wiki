@@ -8,6 +8,13 @@ Doel situatie:
 8 uur en 20 minuten voor dat je moet op staan, ga je naar bed en val je binnen 20 minuten in slaap.
 
 ### Per student: beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.
+Wendy
+
+Mitchel
+
+Levin
+
+Inge
 ### Per student: identificeer en beschrijf een aanname die je doet
 ### Per student: bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt
 <br>
