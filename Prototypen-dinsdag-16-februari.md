@@ -115,8 +115,11 @@ We zouden kiezen voor de Arduino wanneer we meer complexe dingen willen testen e
 * kies per persoon vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept.
 
 [Wendy](https://github.com/WendyBakker/ubipsych/wiki/Week-2----Prototypen-Arduino:-can-you-feel-me%3F-%2313)
+
 Mitchel
+
 Levin
+
 Inge
 
 * kies als team een set sensoren om te kopen
