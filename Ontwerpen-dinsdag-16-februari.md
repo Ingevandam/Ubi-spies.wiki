@@ -1,6 +1,12 @@
 # Ontwerpen dinsdag 16 februari
 ## Probleem opdelen (voldoende)
 ### Beschrijf als team de begin- en doelsituatie van het gekozen probleem.
+Begin situatie:
+8 uur voordat je moet opstaan, besef je dat je moet gaan slapen (om aan genoeg slaap te komen).
+
+Doel situatie:
+8 uur en 20 minuten voor dat je moet op staan, ga je naar bed en val je binnen 20 minuten in slaap.
+
 ### Per student: beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.
 ### Per student: identificeer en beschrijf een aanname die je doet
 ### Per student: bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt
