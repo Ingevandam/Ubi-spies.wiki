@@ -83,7 +83,7 @@ Inge:
 
 Wendy: 
 De Edison maakt gebruik van zijn eigen programmering door middel van een programma, de Arduino programmeer je door middel van INO code, hierdoor is de manier van programmeren voor beide apparaten verschillend.
-
+Wat overeenkomst is dat beide apparaten via de computer zijn te programmeren.
 
 Mitchel:
 De Edison sneller gebruikers klaar dan de Arduino, bij de Arduino moet je zelf nog elementen er aan koppelen.
@@ -94,12 +94,15 @@ De Edison heeft al een eigen stroomvoorziening door middel van een batterij, de 
 
 
 Inge:
-De Edison heeft een beperkt aantal sensoren, bij de Arduino kun je deze toevoegen.
+Overeenkomst is dat ze beide sensoren hebben.
+Verschil is dat de Edison heeft een beperkt aantal sensoren, bij de Arduino kun je deze toevoegen.
 
 
 
 * Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
 <br><br>
+We zouden kiezen voor de Edison wanneer het gaat om het testen van een simpele opdracht, waarbij gebruik wordt gemaakt van dingen die de Edison al kan (Zoals rijden/volgen).
+We zouden kiezen voor de Arduino wanneer we meer complexe dingen willen testen en de mogelijkheid willen hebben tot het uitbreiden van de de test onderdelen.
 
 
 **Definition of Done**
@@ -110,6 +113,15 @@ De Edison heeft een beperkt aantal sensoren, bij de Arduino kun je deze toevoege
 * kijk op deze pagina: http://playground.arduino.cc/Main/InterfacingWithHardware
 * kijk op deze pagina: https://www.sparkfun.com/categories/23?sort_by=popular&per_page=250
 * kies per persoon vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept.
+Wendy: 
+* Humidity and Temperature Sensor - RHT03: luchtvochtigheid en temperatuur meten, hiermee zou je weersvoorspellingen mee kunnen doen. 
+* Flex Sensor: meet hoe ver de strip wordt gebogen, hiermee kun je meten hoe zwaar iets is.
+* Fingerprint Scanner: vinger afdrukken lezen, opslaan en herkennen.
+* Sound Detector: kan geluiden meten/detecteren.
+* PIR Motion Sensor: kan beweging detecteren
+* Mini Photocell: kan de hoeveelheid licht meten
+
+
 * kies als team een set sensoren om te kopen
 <br><br>
 **Definition of done**
