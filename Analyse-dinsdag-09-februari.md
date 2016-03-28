@@ -25,15 +25,5 @@
 * registreer de individuele aspecten op je eigen, indivuele wiki
 * reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
 
-## video van paradox: toepasbaarheid menselijke maat op drones (goed)
-laat zien met een video dat de menselijke maat van toepassing is op drones:
-* benadruk waar het verschil zit in omgang met sensorische informatie
-* verwijs naar mens-wetenschappelijke literatuur
-* individueel: geef een beschouwing waar het essentiele verschil blijkt tussen perceptie en gewaarwording.
-
-[video](https://www.youtube.com/watch?v=IFb5hO5w1eM&feature=youtu.be) 
-
-**Definition of done**<br>
-
-video, te vinden op bijvoorbeeld youtube of vimeo, of ... vindbaar gemaakt in de team wiki
-individueel: beschouwing op je eigen wiki
+**Reflectie**
+Gewaarwording houd in dat je iets meet of registreert, bijvoorbeeld een lichtsensor meet een bepaalde waarde licht, dat is de sensorische input. Perceptie houd in hoe jij de verklaring of gevolgen van het gene wat geregistreerd is ziet. Stel de licht sensor meet geen licht, dan kan dat voor jou betekenen dat het nacht is geworden en je naar bed moet.
