@@ -1,6 +1,6 @@
 # Welkom op de Ubi-spies wiki.
 
-De Ubi-Spies bestaan uit: <br>
+_De Ubi-Spies bestaan uit:_ <br>
 Inge van Dam        0880974 <br>
 Mitchel Ramdjiawan  0805640 <br>
 Levin das Dores     0877782 <br>
